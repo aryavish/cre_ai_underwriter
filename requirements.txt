@@ -1,0 +1,11 @@
+pandas
+numpy
+google-genai
+pydantic
+pydantic-ai
+pypdf
+pypandoc
+matplotlib
+python-dotenv
+pytest
+streamlit
